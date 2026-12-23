@@ -6,6 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Jupyter](https://img.shields.io/badge/Jupyter-notebook-orange.svg)](https://jupyter.org/)
 [![nbmake](https://img.shields.io/badge/tested%20with-nbmake-green.svg)](https://github.com/treebeardtech/nbmake)
+[![Lecture slides](https://img.shields.io/badge/lecture%20slides-35%20decks-1F3B5B.svg)](https://haggair.github.io/agentic-ai-course/)
 
 ---
 
@@ -16,6 +17,10 @@ This repository is the hands-on companion to the book. It provides a working not
 You do not need to read the chapters in order to run the notebooks, but doing so will give you the deepest understanding of *why* each design decision was made. Every notebook is self-contained, annotated, and tested in CI.
 
 ---
+
+## Lecture Slides
+
+A full course built on the book, **Agentic AI: From First Principles to Production**, has 35 slide decks: one for each of chapters 1 to 32, one for the conclusion, a course overview, and a math refresher. Each lecture links to its book chapter and, where one exists, to the matching notebook in this repository. Browse the course at **[haggair.github.io/agentic-ai-course](https://haggair.github.io/agentic-ai-course/)** or get the PDFs from [haggair/agentic-ai-course](https://github.com/haggair/agentic-ai-course). The slides are licensed under CC BY-SA 4.0, the same as the book.
 
 ## The Guardian Angel System (GAS) — Capstone Project
 
